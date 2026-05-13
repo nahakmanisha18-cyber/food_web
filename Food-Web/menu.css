@@ -1,0 +1,630 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+/* ===========================| HEADER |=========================== */
+.custom-navbar {
+    background-color: #ffffff;
+    padding: 12px 0;
+}
+
+.navbar-brand img {
+    height: 45px;
+}
+
+.nav-link {
+    color: #9a0f21 !important;
+    margin: 0 10px;
+    font-weight: 500;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #ffc107 !important;
+}
+
+.btn-warning {
+    font-weight: 600;
+    border-radius: 30px;
+    padding: 6px 20px;
+}
+
+/* Menu Text */
+.navbar .nav-link {
+    color: #9a0f21;
+    font-weight: 500;
+    margin: 0 10px;
+}
+
+/* Hover Effect */
+.navbar .nav-link:hover {
+    color: #ffc107;
+}
+
+/* Dropdown Box */
+.dropdown-menu {
+    background-color: #ebe6e6;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 0;
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-20px);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+    pointer-events: none;
+}
+
+/* Hover to show dropdown */
+.nav-item.dropdown:hover .dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+    pointer-events: auto;
+}
+
+/* Dropdown items */
+.dropdown-item {
+    color: #9a0f21;
+    padding: 8px 20px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Hover effect for items */
+.dropdown-item:hover {
+    background-color: #7c172600;
+    color: #9a0f21;
+}
+/* ===========================| COURSOLE |=========================== */
+.street-section {
+    background: #ffffff;
+    padding: 180px 0;
+    position: relative;
+}
+
+.truck-section {
+    position: relative;
+    text-align: center;
+    background: #ffffff;
+    padding: 80px 0;
+}
+
+/* Text pichhe */
+.bg-text {
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    right: 0%;
+    text-transform: uppercase;
+    font-size: 185px;
+    font-weight: 300;
+    z-index: 1;
+    color: #980f21;
+    letter-spacing: 0px;
+    transform: scaleY(1.5);
+    font-family: Impact, Arial Black, sans-serif;
+    line-height: 1.0;
+
+    /* Animation */
+    opacity: 0;
+    animation: fadeSlideDown 1.5s ease forwards;
+}
+
+@keyframes fadeSlideDown {
+    from {
+        opacity: 0;
+        transform: translateY(250px) scaleY(1.5);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0px) scaleY(1.5);
+    }
+}
+
+.bg-text span {
+    color: #FFC9D0;
+    /* Yellow (tum change kar sakti ho) */
+}
+
+/* Image upar */
+.truck-img {
+    position: relative;
+    z-index: 1;
+    width: 70%;
+
+    opacity: 0;
+    transform: translateY(50px);
+    animation: truckUp 1.5s ease forwards;
+    animation-delay: 0.5s;
+}
+
+/* @keyframes truckUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+} */
+.food-home{
+    position: absolute;
+    right: -100px;
+    bottom: 5px;
+    z-index: 10000;
+}
+.food-card {
+    position: relative;
+    border-radius: 15px;
+    overflow: hidden;
+    cursor: pointer;
+    background: #e7b5bbf7;
+}
+
+.food-card img {
+    width: 100%;
+}
+
+/* CONTENT BOX */
+.content {
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    right: 15px;
+    background: #ffffff;
+    padding: 15px;
+    border-radius: 10px;
+
+    height: 60px;
+    overflow: hidden;
+    transition: 0.4s;
+}
+
+/* TITLE */
+.content h4 {
+    font-size: 20px;
+    font-weight: 100;
+    margin-top: 6px;
+    transform: scaleY(1.5);
+    font-family: Impact, Arial Black, sans-serif;
+}
+
+/* PRICE */
+.price-box {
+    opacity: 0;
+    transform: translateY(15px);
+    transition: 0.4s;
+}
+
+.price-box span {
+    background: #8B1E2D;
+    color: #fff;
+    padding: 8px 15px;
+    border-radius: 8px;
+    display: inline-block;
+}
+
+/* HOVER */
+.food-card:hover .content {
+    height: 120px;
+}
+
+.food-card:hover .price-box {
+    opacity: 1;
+    transform: translateY(0);
+}
+/* ===========================| PRODUCT |=========================== */
+.product-section {
+    background-color: #FFECEF;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    font-weight: 300;
+    color: #000000;
+    transform: scaleY(1.5);
+    font-family: Impact, Arial Black, sans-serif;
+    /* transform: scaleY(1.2); */
+    line-height: 1.0;
+}
+
+.product-card {
+    background-color: #FFECEF;
+    border: 1px dashed #9b2437;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-card .card-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+}
+
+.product-card .card-title {
+    font-weight: 300;
+    font-size: 25px;
+    margin-top: 10px;
+    font-family: Impact, Arial Black, sans-serif;
+    line-height: 1.0;
+}
+
+.product-card .card-text {
+    font-weight: 600;
+    font-family: Impact, Arial Black, sans-serif;
+    font-size: 30px;
+}
+
+/* Button always bottom */
+.product-card .btn {
+    border-radius: 30px;
+    padding: 5px 15px;
+    font-weight: 600;
+    background-color: #ffc107;
+    margin-top: auto;
+}
+/* ===========================| WANTED BITES |=========================== */
+.food-section {
+    background: #a61c2f;
+}
+
+.title {
+    color: white;
+    font-size: 42px;
+    transform: scaleY(1.5);
+    font-family: Impact, Arial, sans-serif;
+}
+
+/* CARD */
+.food-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+/* IMAGE */
+.food-card .img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 20px;
+    transition: 0.5s;
+}
+
+/* HOVER ZOOM */
+.food-card:hover .img {
+    transform: scale(1.1);
+}
+
+/* WHITE BORDER BOX (Floating frame) */
+.border-box {
+    position: absolute;
+    bottom: 70px;
+    left: 20px;
+    right: 20px;
+    height: 250px;
+    /* border: 8px solid white; */
+    /* border-radius: 20px; */
+    pointer-events: none;
+}
+.border-box img {
+    width: 100%;
+    height: 245px;
+    object-fit: cover;
+    border-radius: 20px;
+    transition: 0.5s;
+    border: 10px solid white;
+}
+
+/* TEXT BOX */
+.content-box {
+    position: absolute;
+    bottom: 100px;
+    left: 40px;
+    right: 40px;
+    background: white;
+    padding: 15px;
+    /* height: 50px; */
+    border-radius: 10px;
+    text-align: center;
+    transition: 0.4s;
+}
+
+.content-box h5 {
+    margin: 0;
+    font-weight: 500;
+    font-size: 18px;
+    transform: scaleY(1.5);
+    font-family: Impact, Arial, sans-serif;
+}
+
+.content-box p {
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+/* HOVER EFFECT */
+.food-card:hover .content-box {
+    background: black;
+    color: white; }
+/* ===========================| ELEVATES |=========================== */
+.testimonial-card {
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.start{
+    font-size: 50px;
+    font-weight: 800;
+    color:hwb(0 100% 0%);
+    -webkit-text-stroke:2px gray;
+    margin-left: 40px;
+    font-family: "Oswald", sans-serif;
+}
+.testimonial-card p{
+    font-size: 20px;
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    line-height: 25px;
+    color: rgb(0, 0, 0);
+    margin-top: 20px;
+}
+.sta i{
+    color:orange;
+    font-size: 10px;
+}
+.name{
+    font-family: 'Montserrat', sans-serif;
+    transform: scaleY(1.5);
+    font-weight: 900;
+    font-size:15px;
+    text-transform: uppercase;
+
+}
+
+/* ===========================| SCROLL IMAGE |=========================== */
+/* marquee container */
+.marquee {
+  overflow: hidden;
+  background: #ffffff;
+  padding: 10px 0;
+}
+
+/* moving content */
+.marquee-content {
+  display: flex;
+  animation: scroll 20s linear infinite;
+}
+
+/* pause on hover */
+.marquee:hover .marquee-content {
+  animation-play-state: paused;
+}
+
+/* image styling (UPDATED) */
+.marquee img {
+  width: 325px;        /* ⬅️ size bada */
+  height: 210px;       /* ⬅️ height bhi bada */
+  object-fit: cover;
+  margin: 12px;        /* thoda spacing */
+  border-radius: 15px;
+  transition: transform 0.3s ease; /* smooth hover */
+}
+
+/* hover effect (optional but sexy 😄) */
+.marquee img:hover {
+  transform: scale(1.05);
+}
+
+/* animation */
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* ===========================| FOOTER IMAGE |=========================== */
+/* section background */
+.footer-image  {
+    background: url("image/f-bg.jpg") center/cover no-repeat;
+    padding: 100px 0px 0px;
+    position: relative;
+}
+
+/* dark overlay (important for readability) */
+.footer-image ::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0);
+    z-index: 1;
+}
+
+/* card */
+.content-card {
+    position: relative;
+    z-index: 2;
+    max-width: 700px;
+    padding: 40px 50px;
+    border-radius: 20px;
+    /* glass effect 🔥 */
+    background: rgb(255, 254, 254);
+    backdrop-filter: blur(10px);
+
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+/* heading */
+.main-heading {
+    font-size: 48px;
+    font-weight: 900;
+    color: #000000;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+    line-height: 40px;
+    font-weight: 100;
+    font-family: Impact, Arial Black, sans-serif;
+    transform: scaleY(1.2);
+    line-height: 1.0;
+
+}
+/* card */
+.timing-section .card{
+    background-color: #9B2437;
+    padding: 5px 15px;
+    border: none;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+/* timing */
+.timing-section h4 {
+    color: #ffffff;
+    font-size:27px;
+    margin-top: 10px;
+    font-weight: 100;
+    font-family: Impact, Arial Black, sans-serif;
+    transform: scaleY(1.2);
+    line-height: 1.0;
+}
+/* marquee */
+.footer-image .marquee {
+    position: relative;
+    z-index: 2;
+    margin-top: 80px;
+    overflow: hidden;
+    white-space: nowrap;
+    padding: 20px 0;
+    background: transparent !important;
+}
+
+/* scrolling wrapper */
+.footer-image .marquee-content {
+    display: flex;              /* ⬅️ important */
+    width: max-content;         /* ⬅️ full width automatically */
+    animation: scrollText 15s linear infinite;
+}
+
+/* pause on hover */
+.footer-image .marquee:hover .marquee-content {
+    animation-play-state: paused;
+}
+
+/* text */
+.footer-image .marquee span {
+    font-size: 180px;
+    font-weight: bold;
+    letter-spacing: 0;
+    margin: 0;
+    padding: 0;
+    color: white;
+    text-transform: uppercase;
+
+    display: inline-block;
+    font-family: Impact, Arial Black, sans-serif;
+
+    transform: scaleY(1.2);
+    line-height: 1.2;
+
+    flex-shrink: 0;  /* ⬅️ important (text compress nahi hoga) */
+}
+
+/* animation */
+@keyframes scrollText {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+/* ===========================| FOOTER |=========================== */
+/* footer background */
+.footer-section {
+    background: #ffffff;
+    color: #000000;
+    padding: 60px 0 20px;
+}
+
+/* logo */
+.footer-logo {
+    width: 180px;
+}
+
+/* social icons */
+.social-icons a {
+    display: inline-block;
+    color: #000000bd;
+    font-size: 18px;
+    margin-right: 15px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: red;
+}
+
+/* headings */
+.footer-section h5 {
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.footer-section p{
+    color: #9B2437;
+    font-family: Impact, Arial Black, sans-serif;
+    transform: scaleY(1.2);
+    line-height: 1.2;
+    font-size: 35px;
+    text-transform: uppercase;
+
+}
+/* links */
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+.sty h4{
+    color: #000000d4;
+    font-family: Impact, Arial Black, sans-serif;
+    transform: scaleY(1.2);
+    line-height: 1.2;
+    font-size: 20px;
+    font-weight: 100;
+    text-transform: uppercase;
+}
+
+.footer-section ul li {
+    margin-bottom: 6px;
+    color: #00000092;
+    cursor: pointer;
+}
+
+.footer-section ul li:hover {
+    color: #000000;
+}
+
+/* bottom bar */
+.footer-bottom {
+    border-top: 1px solid #333;
+    padding-top: 15px;
+    font-size: 14px;
+}
+
+/* bottom links */
+.footer-links a {
+    color: #000000;
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: #000000;
+}

@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+            integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+            crossorigin="anonymous" referrerpolicy="no-referrer" />
+            <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="faq.css">
+    <link rel="stylesheet" href="media.css">
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <title>Testy Food</title>
+</head>
+<body>
+    <!-- ==============================| HEADER SECTION |============================== -->
+ <nav class="navbar navbar-expand-lg custom-navbar">
+    <div class="container">
+    
+        <!-- Logo -->
+        <a class="navbar-brand" href="#">
+            <img src="image/logo.png" alt="Logo">
+        </a>
+    
+        <!-- Toggle Button -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+    
+        <!-- Menu -->
+        <div class="collapse navbar-collapse" id="mainMenu">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+            
+                <li class="nav-item">
+                    <a class="nav-link" href="menu.html">Menu</a>
+                </li>
+            
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About Us</a>
+                </li>
+            
+                <!-- Dropdown -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle active-link" href="#" role="button" data-bs-toggle="dropdown">
+                        Contact
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item active-item" href="faq.html">FAQ</a></li>
+                        <li><a class="dropdown-item" href="404.html">404</a></li>
+                        <li><a class="dropdown-item" href="coming-soon.html">Coming Soon</a></li>
+                    </ul>
+                </li>
+            
+            </ul>
+            
+    
+            <!-- Button -->
+            <a href="#" class="btn btn-warning ms-lg-3">Find Us</a>
+        </div>
+
+    </div>
+    </nav>
+<!-- ==============================| HERO SECTION |============================== -->
+<section class="hero" id="home">
+    <div class="hero-image-container">
+        <img src="image/faq-1.avif" class="hero-image">
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content container">
+        <p class="mb-5" data-aos="fade-up" data-aos-delay="100">
+            We craft every bite with passion, from sizzling grills to fresh ingredients, delivering bold flavors that excite,<br>
+            satisfy, and keep you coming back for more with every delicious moment — truly unforgettable experiences.
+        </p>
+        <div class="row justify-content-center g-4">
+            <div class="col-md-4"  data-aos="fade-up" data-aos-delay="100">
+                <div class="food-card">
+                    <img src="image/c-2.png">
+                    <div class="content">
+                        <h4>SMASH REBEL BURGER</h4>
+                        <div class="price-box">
+                            <span>$9.90 →</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4"  data-aos="fade-up" data-aos-delay="200">
+                <div class="food-card">
+                    <img src="image/c-2.png">
+                    <div class="content">
+                        <h4>SMASH REBEL BURGER</h4>
+                        <div class="price-box">
+                            <span>$9.90 →</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4"  data-aos="fade-up" data-aos-delay="300">
+                <div class="food-card">
+                    <img src="image/c-2.png">
+                    <div class="content">
+                        <h4>SMASH REBEL BURGER</h4>
+                        <div class="price-box">
+                            <span>$9.90 →</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <h1  data-aos="fade-up" data-aos-delay="400" >BOLD FLAVORS</h1>
+    </div>
+</section>
+<!-- ===========================| TRUST SECTION |=========================== -->
+<section class="trust-section">
+    <div class="container">
+
+        <h2 class="main-heading"  data-aos="fade-up" data-aos-delay="100">WHERE CARE, QUALITY, AND TRUST MEET</h2>
+
+        <div class="trust-wrapper">
+
+            <!-- LEFT IMAGE -->
+            <div class="trust-image"  data-aos="fade-up" data-aos-delay="100">
+                <img src="image/faq-2.jpeg" alt="burger">
+            </div>
+
+            <!-- RIGHT CONTENT -->
+            <div class="trust-content">
+
+                <!-- RED CARD -->
+                <div class="red-card" data-aos="fade-left" data-aos-delay="300">
+                    <div class="icon">
+                        <img src="image/trust-1.png" alt="Party Icon">
+                    </div>
+                    <h3>BUILT ON TRUST AND CONSISTENCY</h3>
+                    <p>
+                        We believe great service isn’t a one-time act but a continuous commitment. Every interaction is designed to feel
+                        reliable, attentive, and genuinely centered around your expectations and comfort.
+                    </p>
+                </div>
+
+                <!-- WHITE CARD -->
+                <div class="card white-card" data-aos="fade-left" data-aos-delay="400">
+                    <div class="icon">
+                        <img src="image/s-1.png"
+                            alt="Party Icon">
+                    </div>
+                    <h3>DESIGNER FOR REAL LIFE NEEDS</h3>
+                    <p>
+                        We believe great service isn’t a one-time act but a continuous commitment. Every interaction is designed to feel
+                        reliable, attentive, and genuinely centered around your expectations and comfort.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+<!-- ===========================| FAQ |=========================== -->
+<section class="event-section d-flex align-items-center">
+  <div class="container">
+
+    <div class="card event-card shadow-lg" data-aos="fade-up" data-aos-delay="200">
+      <h2 class="text-center mb-4 head">FAQ</h2>
+      <div class="row align-items-center">
+        <div class="col-lg-12">
+            <div class="faq-item">
+                <div class="faq-question">
+                  <span>HOW FAR IN ADVANCE SHOULD I BOOK?</span>
+                  <button class="faq-btn">↓</button>
+                </div>
+                <div class="faq-answer">
+                    Minimum orders usually start at 50 servings. The exact minimum may vary depending on the event type, date, and location.
+                </div>
+              </div>
+          
+              <div class="faq-item">
+                <div class="faq-question">
+                  <span>WHAT IS THE MINIMUM ORDER TO BOOK THE TRUCK?</span>
+                  <button class="faq-btn">↓</button>
+                </div>
+                <div class="faq-answer">
+                    Minimum orders usually start at 50 servings. The exact minimum may vary depending on the event type, date, and location.
+                </div>
+              </div>
+          
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>How far in advance should I book?</span>
+                    <button class="faq-btn">↓</button>
+                </div>
+                <div class="faq-answer">
+                    Minimum orders usually start at 50 servings. The exact minimum may vary depending on the event type, date, and
+                    location.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>How far in advance should I book?</span>
+                    <button class="faq-btn">↓</button>
+                </div>
+                <div class="faq-answer">
+                    Minimum orders usually start at 50 servings. The exact minimum may vary depending on the event type, date, and
+                    location.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>How far in advance should I book?</span>
+                    <button class="faq-btn">↓</button>
+                </div>
+                <div class="faq-answer">
+                    Minimum orders usually start at 50 servings. The exact minimum may vary depending on the event type, date, and
+                    location.
+                </div>
+            </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+<!-- ===========================| FOOTER IMAGE |=========================== -->
+<div class="container-fluid  footer-image text-center">
+
+  <!-- CARD -->
+  <div class="content-card mx-auto" data-aos="fade-up" data-aos-delay="200">
+
+    <h2 class="main-heading">
+      GOOD FOOD. FAST VIBES.<br>
+      STREET ENERGY
+    </h2>
+
+    <div class="row justify-content-center timing-section">
+      <div class="col-12 card">
+        <h4>MON - TUE : CLOSED</h4>
+      </div>
+      <div class="col-12 card">
+        <h4>WED - FRI : 4PM - 10PM</h4>
+      </div>
+      <div class="col-12 card">
+        <h4>SAT - SUN : 12PM - 10PM</h4>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- MARQUEE -->
+  <div class="marquee">
+    <div class="marquee-content">
+
+      <span>Testytbite</span>
+      <span>Testytbite</span>
+      <span>Testytbite</span>
+      <span>Testytbite</span>
+      <span>Testytbite</span>
+    </div>
+  </div>
+
+</div>
+<!-- ===========================| FOOTER |=========================== -->
+<footer class="footer-section">
+
+  <div class="container">
+
+    <div class="row gy-4">
+
+      <!-- Logo + Social -->
+      <div class="col-lg-4 col-md-6">
+        <img src="image/footer-logo.png"
+          class="footer-logo mb-3">
+
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-tiktok"></i></a>
+          <a href="#"><i class="fab fa-threads"></i></a>
+        </div>
+      </div>
+
+      <!-- Contact -->
+      <div class="col-lg-4 col-md-6">
+        <h5>Have a question?</h5>
+        <p>Testytbite@mail.com</p>
+
+        <h5 class="mt-3">Give us a call</h5>
+        <p>+1 234 567 890</p>
+      </div>
+
+      <!-- Links -->
+      <div class="col-lg-4 col-md-12">
+        <div class="row">
+
+          <div class="col-6 sty">
+            <h4>Home</h4>
+            <ul>
+              <li>Resources</li>
+              <li>Resources</li>
+              <li>Resources</li>
+              <li>Resources</li>
+            </ul>
+          </div>
+
+          <div class="col-6 sty">
+            <h4>Menu</h4>
+            <ul>
+              <li>FAQ’s</li>
+              <li>Contact</li>
+              <li>Help Center</li>
+              <li>Testimonials</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="footer-bottom mt-4 d-flex flex-wrap justify-content-between align-items-center">
+      <div>
+        © 2025 All Rights Reserved
+      </div>
+
+      <div class="footer-links">
+        <a href="#">Home</a>
+        <a href="#">Menu</a>
+        <a href="#">Service</a>
+        <a href="#">About</a>
+      </div>
+    </div>
+
+  </div>
+
+</footer>
+
+
+
+
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    
+    <script>
+      AOS.init({
+        duration: 1200,
+        once: true
+      });
+    </script>
+    
+     <script>
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry, index) => {
+          if (entry.isIntersecting) {
+
+            // stagger delay (ek ke baad ek aayega)
+            setTimeout(() => {
+              entry.target.classList.add("active");
+            }, index * 200);
+
+          }
+        });
+      }, {
+        threshold: 0.3
+      });
+
+      document.querySelectorAll(".left-anim, .right-anim").forEach(el => {
+        observer.observe(el);
+      });
+     </script>
+     <script>
+        const items = document.querySelectorAll(".faq-item");
+        
+        items.forEach(item => {
+            item.querySelector(".faq-question").addEventListener("click", () => {
+        
+                // ek hi open rahe
+                items.forEach(el => {
+                    if (el !== item) el.classList.remove("active");
+                });
+        
+                item.classList.toggle("active");
+            });
+        });
+        </script>
+</body>
+</html>

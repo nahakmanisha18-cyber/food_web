@@ -1,0 +1,49 @@
+@media (max-width: 1200px) {
+    .bg-text {
+        font-size: 100px;
+    }
+    .truck-img {
+        width: 50%;
+    }
+    .food-box {
+        width: 260px;
+    }
+    .food-box h4 {
+        padding: 20px 12px;
+        font-size: 16px;
+    }
+}
+
+@media(max-width: 992px) {
+    .bg-text {
+        font-size: 80px;
+    }
+    .truck-img {
+        width: 60%;
+    }
+    .food-box {
+        width: 240px;
+        bottom: -45px;
+    }
+    .food-box h4 {
+        font-size: 15px;
+        padding: 18px 10px;
+    }
+}
+
+@media(max-width:768px) {
+
+    .bg-text {
+        font-size: 40px;
+    }
+
+    .truck-img {
+        width: 90%;
+    }
+
+    .food-box {
+        position: relative;
+        margin: 20px auto;
+    }
+}
+/* ===========================| PRODUCT |=========================== */

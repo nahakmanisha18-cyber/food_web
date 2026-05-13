@@ -1,0 +1,1045 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+/* ===========================| HEADER |=========================== */
+.custom-navbar {
+    background-color: #9b2437;
+    padding: 12px 0;
+}
+
+.navbar-brand img {
+    height: 45px;
+}
+
+.nav-link {
+    color: #fff !important;
+    margin: 0 10px;
+    font-weight: 500;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #ffc107 !important;
+}
+
+.btn-warning {
+    font-weight: 600;
+    border-radius: 30px;
+    padding: 6px 20px;
+}
+/* Menu Text */
+.navbar .nav-link {
+    color: #fff;
+    font-weight: 500;
+    margin: 0 10px;
+}
+
+/* Hover Effect */
+.navbar .nav-link:hover {
+    color: #ffc107;
+}
+
+/* Dropdown Box */
+.dropdown-menu {
+    background-color: #7c1726dc;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 0;
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-20px);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+    pointer-events: none;
+}
+
+/* Hover to show dropdown */
+.nav-item.dropdown:hover .dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+    pointer-events: auto;
+}
+
+/* Dropdown items */
+.dropdown-item {
+    color: #fff;
+    padding: 8px 20px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Hover effect for items */
+.dropdown-item:hover {
+    background-color: #7c172600;
+    color: #ffc107;
+}
+/* ===========================| COURSOLE |=========================== */
+.street-section {
+    background: #9b2437;
+    padding: 180px 0;
+    position: relative;
+}
+
+.truck-section {
+    position: relative;
+    text-align: center;
+    background: #9b2437;
+    padding: 0px 0;
+}
+
+/* Text pichhe */
+.bg-text {
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    right: 0%;
+    text-transform: uppercase;
+    font-size: 185px;
+    font-weight: 300;
+    z-index: 1;
+    color: #ffffff;
+    letter-spacing: 0px;
+    transform: scaleY(1.5);
+    font-family: Impact, Arial Black, sans-serif;
+    line-height: 1.0;
+
+    /* Animation */
+    opacity: 0;
+    animation: fadeSlideDown 1.5s ease forwards;
+}
+
+@keyframes fadeSlideDown {
+    from {
+        opacity: 0;
+        transform: translateY(250px) scaleY(1.5);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0px) scaleY(1.5);
+    }
+}
+.bg-text span {
+    color: #FFC9D0;
+    /* Yellow (tum change kar sakti ho) */
+}
+
+/* Image upar */
+.truck-img {
+    position: relative;
+    z-index: 1;
+    width: 60%;
+
+    opacity: 0;
+    transform: translateY(50px);
+    animation: truckUp 1.5s ease forwards;
+    animation-delay: 0.5s;
+}
+
+/* @keyframes truckUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+} */
+.food-card {
+    position: relative;
+    border-radius: 15px;
+    overflow: hidden;
+    cursor: pointer;
+    background: #ffffff;
+}
+
+.food-card img {
+    width: 100%;
+}
+
+/* CONTENT BOX */
+.content {
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    right: 15px;
+
+    background: #e7b5bbf7;
+    padding: 15px;
+    border-radius: 10px;
+
+    height: 60px;
+    overflow: hidden;
+    transition: 0.4s;
+}
+
+/* TITLE */
+.content h4 {
+    font-size: 20px;
+    font-weight: 100;
+    margin-top: 6px;
+    transform: scaleY(1.5);
+    font-family: Impact, Arial Black, sans-serif;
+}
+
+/* PRICE */
+.price-box {
+    opacity: 0;
+    transform: translateY(15px);
+    transition: 0.4s;
+}
+
+.price-box span {
+    background: #8B1E2D;
+    color: #fff;
+    padding: 8px 15px;
+    border-radius: 8px;
+    display: inline-block;
+}
+
+/* HOVER */
+.food-card:hover .content {
+    height: 120px;
+}
+
+.food-card:hover .price-box {
+    opacity: 1;
+    transform: translateY(0);
+}
+/* ===========================| PRODUCT |=========================== */
+.product-section {
+    background-color: #FFECEF;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    font-weight: 300;
+    color: #000000;
+    transform: scaleY(1.5);
+    font-family: Impact, Arial Black, sans-serif;
+    /* transform: scaleY(1.2); */
+    line-height: 1.0;
+}
+
+.product-card {
+    background-color: #FFECEF;
+    border: 1px dashed #9b2437;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-card .card-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+}
+
+.product-card .card-title {
+    font-weight: 300;
+    font-size: 25px;
+    margin-top: 10px;
+    font-family: Impact, Arial Black, sans-serif;
+    line-height: 1.0;
+}
+
+.product-card .card-text {
+    font-weight: 600;
+    font-family: Impact, Arial Black, sans-serif;
+    font-size: 30px;
+}
+
+/* Button always bottom */
+.product-card .btn {
+    border-radius: 30px;
+    padding: 5px 15px;
+    font-weight: 600;
+    background-color: #ffc107;
+    margin-top: auto;
+}
+
+/* ===========================| SERVICE |=========================== */
+.services-section {
+  background-color: #f8f9fa; /* Light background */
+}
+
+.section-title2 {
+  font-size: 2rem;
+    font-weight: 300;
+    color: #000000;
+    transform: scaleY(1.5);
+    font-family: Impact, Arial Black, sans-serif;
+    /* transform: scaleY(1.2); */
+    line-height: 1.0;
+}
+
+.service-box {
+  background-color: #FFECEF;
+}
+.service-title {
+  font-size: 30px;
+  font-weight: 200;
+  color: #000000;
+  font-family: Impact, Arial Black, sans-serif;
+    /* transform: scaleY(1.2); */
+   line-height: 1.0;
+   margin-top: 25px;;
+}
+
+.service-desc {
+  font-size: 16px;
+  margin-top: 25px;
+  line-height: 1.5;
+  font-weight: 500;
+}
+/* ===========================| TRACK FOOD |=========================== */
+.event-section{
+    height: 900px;   /* Fixed height */
+    width: 100%;
+
+    background-image: url('image/bg-1.jpg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;   /* 500px area ko pura fill karega */
+}
+.event-card{
+    background: #fff;
+    border-radius: 15px;
+    padding:50px;
+}
+.head{
+    font-size: 2rem;
+    font-weight: 100;
+    color: #000000;
+    transform: scaleY(1.5);font-family: Impact, Arial Black, sans-serif;
+        /* transform: scaleY(1.2); */
+        line-height: 1.0;
+}
+/* Left Image Height Proper */
+.card-img-left{
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-top: 30px;
+}
+
+/* Event Text Layout */
+.event-item h5{
+    display: flex;
+    justify-content: space-between;
+    font-size: 25px;
+    font-weight: 100;
+    transform: scaleY(1.5);
+    margin-top: 10px;
+    transition: 0.2;
+    font-family: Impact, Arial Black, sans-serif;
+    /* transform: scaleY(1.2); */
+    line-height: 1.0;
+}
+.event-item h5:hover{
+    color: #000000;
+    transition: 0.2;
+}
+.active{
+    color: #3f3f3f48;
+}
+.act1{
+   color: #000000;
+}
+.act2{
+    color: #ffc107;
+}
+.event-item span{
+    color: #ffc1074d;
+}
+.event-item span:hover{
+     color: #ffc107;
+}
+
+/* ===== Responsive Fix for Mobile ===== */
+@media (max-width: 700px){
+
+    .event-section{
+        height: auto;
+        padding: 40px 15px;
+    }
+
+    .event-card{
+        padding: 25px;
+    }
+
+    /* Hide left image */
+    .card-img-left{
+        display: none;
+    }
+
+    /* Make text column full width */
+    .event-card .col-lg-6{
+        width: 100%;
+    }
+
+    .head{
+        font-size: 1.5rem;
+        transform: scaleY(1.2);
+        margin-bottom: 20px;
+    }
+
+    .event-item h5{
+        font-size: 16px;
+        line-height: 30px;
+        transform: scaleY(1);
+        flex-direction: row;
+    }
+
+    .event-item span{
+        font-size: 14px;
+    }
+
+    hr{
+        margin: 10px 0;
+    }
+}
+@media (max-width: 992px){
+
+    .card-img-left{
+        height: 300px !important;
+    }
+
+    .event-item h5{
+        font-size: 14px !important;
+        line-height: 25px !important;
+    }
+}
+
+@media (max-width: 1200px){
+
+    .event-item h5{
+        font-size: 18px;          /* text chhota */
+        line-height: 60px;
+        white-space: nowrap;     /* 2 line me nahi jayega */
+        overflow: hidden;        /* bahar ka text hide */
+        text-overflow: ellipsis; /* ... show karega */
+    }
+
+    .event-item span{
+        margin-left: 10px;
+        font-size: 14px;
+        white-space: nowrap;
+    }
+}
+/* ===========================| FOOD1 |=========================== */
+.food-details {
+    background-color: #ffffff;
+    position: relative;
+}
+/* heading */
+.food1-text span {
+    color: #33333391;
+    position: relative;
+    z-index: 0;
+}
+.food1-text h1 {
+    font-size: 155px;
+    font-weight: 900;
+    color: #9B2437;
+    transform: scaleY(1.5);
+    font-family: Impact, Arial Black, sans-serif;
+    line-height: 1.0;
+    opacity: 0;
+}
+
+/* Default state */
+.left-anim,
+.right-anim {
+    opacity: 0;
+}
+
+/* Scroll ke baad animation */
+.left-anim.active {
+    animation: slideLeft 1s ease forwards;
+}
+
+.right-anim.active {
+    animation: slideRight 1s ease forwards;
+}
+
+/* KEYFRAMES (scaleY same rakha = size fix) */
+@keyframes slideLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-100px) scaleY(1.5);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0) scaleY(1.5);
+    }
+}
+
+@keyframes slideRight {
+    from {
+        opacity: 0;
+        transform: translateX(100px) scaleY(1.5);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0) scaleY(1.5);
+    }
+}
+.food1-text .cen {
+    position: relative;
+    z-index: 1;
+}
+.food1-text .str:hover {
+    transition: 0.3s;
+    color: #9B2437;
+}
+.food1-text .cen{
+    margin-left: 500px;
+    margin-top: 80px;
+}
+
+.food-details .img {
+    position: absolute;
+    top: 100px;
+    left:-10px;
+}
+.food-details .img img {
+    height: 450px;
+    transform: rotateZ(10deg);
+    transition: 0.2s;
+
+}
+.food-details .img img:hover {
+    transition: 0.2s;
+    transform: rotateZ(var(--angle));
+}
+/*food image2 */
+
+.food-details .right-image {
+    position: absolute;
+    right: 100px;
+    bottom: -200px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    /* right side align */
+    max-width: 800px;
+
+}
+
+.food-details .right-image img {
+    height: 280px;
+    transition: transform 0.3s ease;
+    margin-bottom: 15px;
+    
+}
+
+.food-details .right-image img:hover {
+    transform: scale(1.1);
+}
+
+.ltext {
+    text-align: right;
+    font-size: 15px;
+    color: #3a3939ac;
+    line-height: 1.6;
+    margin-left: 280px;
+}
+/* ================= TABLET ================= */
+
+@media (max-width: 992px) {
+
+    .food-details {
+        padding: 80px 20px;
+    }
+
+    .food1-text {
+        text-align: center;
+    }
+
+    .food1-text h1 {
+        font-size: 65px;
+        line-height: 75px;
+        transform: scaleY(1.25);
+    }
+
+    .food1-text .cen {
+        margin-left: 0;
+        margin-top: 20px;
+    }
+
+    /* main food image */
+
+    .food-details .img {
+        position: relative;
+        top: 0;
+        left: 0;
+        text-align: center;
+        margin-top: 50px;
+    }
+
+    .food-details .img img {
+        height: 320px;
+        transform: rotate(6deg);
+    }
+
+    /* right image */
+
+    .food-details .right-image {
+        position: relative;
+        right: 0;
+        bottom: 0;
+        align-items: center;
+        text-align: center;
+        margin-top: 60px;
+        max-width: 600px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .food-details .right-image img {
+        height: 240px;
+    }
+
+    .ltext {
+        margin-left: 0;
+        font-size: 17px;
+        text-align: center;
+        padding: 0 40px;
+        line-height: 1.7;
+    }
+
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 576px) {
+
+    .food-details {
+        padding: 60px 15px;
+    }
+
+    .food1-text h1 {
+        font-size: 40px;
+        line-height: 48px;
+        transform: scaleY(1.15);
+    }
+
+    .food-details .img {
+        margin-top: 30px;
+    }
+
+    .food-details .img img {
+        height: 210px;
+        transform: rotate(4deg);
+    }
+
+    .food-details .right-image {
+        margin-top: 40px;
+    }
+
+    .food-details .right-image img {
+        height: 170px;
+    }
+
+    .ltext {
+        font-size: 15px;
+        padding: 0 15px;
+        line-height: 1.6;
+    }
+
+}
+
+
+/* ================= EXTRA SMALL DEVICES ================= */
+
+@media (max-width: 400px) {
+
+    .food1-text h1 {
+        font-size: 32px;
+        line-height: 40px;
+    }
+
+    .food-details .img img {
+        height: 180px;
+    }
+
+    .food-details .right-image img {
+        height: 150px;
+    }
+
+    .ltext {
+        font-size: 14px;
+    }
+
+}
+
+/* ===========================| FOOD |=========================== */
+.food-section{
+     background-color: #FFECEF;
+     margin-top: 300px;
+}
+
+.main-heading{
+    font-size: 2rem;
+    font-weight: 900;
+    color: #000000;
+    transform: scaleY(1.5);
+    font-family: "Bebas Neue", sans-serif;
+}
+
+/* Card */
+.food-card{
+    background: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    
+}
+
+/* Left Text */
+.text-card h4{
+    font-weight: 800;
+    font-size: 32px;
+    letter-spacing: 1px;
+    margin: 30px 0;
+   font-family: Impact, Arial Black, sans-serif;
+    transform: scaleY(1.2);
+    line-height: 1.0;
+   
+}
+.text-card .pin{
+    color: #3a3939;
+}
+
+.text-card .pen{
+    color: #9B2437;
+}
+.text-card .pin:hover{
+    color: #9B2437;
+    transition: 0.5s;
+}
+.back{
+    background-color: #000000;
+}
+.text-card hr{
+    margin: 0;
+    border-color: #ddd;
+}
+
+/* Right Image */
+.food-img{
+    width:100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Tablet */
+@media (max-width: 992px){
+    .food-img{
+        height: 350px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px){
+
+    .main-heading{
+        font-size: 1.6rem;
+    }
+
+    .food-card{
+        text-align: center;
+    }
+
+    .text-card h4{
+        font-size: 16px;
+    }
+
+    .food-img{
+        height: 280px;
+    }
+}
+
+/* ===========================| ELEVATES |=========================== */
+.testimonial-card {
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.start{
+    font-size: 50px;
+    font-weight: 800;
+    color:hwb(0 100% 0%);
+    -webkit-text-stroke:2px gray;
+    margin-left: 40px;
+    font-family: "Oswald", sans-serif;
+}
+.testimonial-card p{
+    font-size: 20px;
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    line-height: 25px;
+    color: rgb(0, 0, 0);
+    margin-top: 20px;
+}
+.sta i{
+    color:orange;
+    font-size: 10px;
+}
+.name{
+    font-family: 'Montserrat', sans-serif;
+    transform: scaleY(1.5);
+    font-weight: 900;
+    font-size:15px;
+    text-transform: uppercase;
+
+}
+
+/* ===========================| SCROLL IMAGE |=========================== */
+/* marquee container */
+.marquee {
+  overflow: hidden;
+  background: #ffffff;
+  padding: 10px 0;
+}
+
+/* moving content */
+.marquee-content {
+  display: flex;
+  animation: scroll 20s linear infinite;
+}
+
+/* pause on hover */
+.marquee:hover .marquee-content {
+  animation-play-state: paused;
+}
+
+/* image styling (UPDATED) */
+.marquee img {
+  width: 325px;        /* ⬅️ size bada */
+  height: 210px;       /* ⬅️ height bhi bada */
+  object-fit: cover;
+  margin: 12px;        /* thoda spacing */
+  border-radius: 15px;
+  transition: transform 0.3s ease; /* smooth hover */
+}
+
+/* hover effect (optional but sexy 😄) */
+.marquee img:hover {
+  transform: scale(1.05);
+}
+
+/* animation */
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* ===========================| FOOTER IMAGE |=========================== */
+/* section background */
+.footer-image  {
+    background: url("image/f-bg.jpg") center/cover no-repeat;
+    padding: 100px 0px 0px;
+    position: relative;
+}
+
+/* dark overlay (important for readability) */
+.footer-image ::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0);
+    z-index: 1;
+}
+
+/* card */
+.content-card {
+    position: relative;
+    z-index: 2;
+    max-width: 700px;
+    padding: 40px 50px;
+    border-radius: 20px;
+    /* glass effect 🔥 */
+    background: rgb(255, 254, 254);
+    backdrop-filter: blur(10px);
+
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+/* heading */
+.main-heading {
+    font-size: 48px;
+    font-weight: 900;
+    color: #000000;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+    line-height: 40px;
+    font-weight: 100;
+    font-family: Impact, Arial Black, sans-serif;
+    transform: scaleY(1.2);
+    line-height: 1.0;
+
+}
+/* card */
+.timing-section .card{
+    background-color: #9B2437;
+    padding: 5px 15px;
+    border: none;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+/* timing */
+.timing-section h4 {
+    color: #ffffff;
+    font-size:27px;
+    margin-top: 10px;
+    font-weight: 100;
+    font-family: Impact, Arial Black, sans-serif;
+    transform: scaleY(1.2);
+    line-height: 1.0;
+}
+/* marquee */
+.footer-image .marquee {
+    position: relative;
+    z-index: 2;
+    margin-top: 80px;
+    overflow: hidden;
+    white-space: nowrap;
+    padding: 20px 0;
+    background: transparent !important;
+}
+
+/* scrolling wrapper */
+.footer-image .marquee-content {
+    display: flex;              /* ⬅️ important */
+    width: max-content;         /* ⬅️ full width automatically */
+    animation: scrollText 15s linear infinite;
+}
+
+/* pause on hover */
+.footer-image .marquee:hover .marquee-content {
+    animation-play-state: paused;
+}
+
+/* text */
+.footer-image .marquee span {
+    font-size: 180px;
+    font-weight: bold;
+    letter-spacing: 0;
+    margin: 0;
+    padding: 0;
+    color: white;
+    text-transform: uppercase;
+
+    display: inline-block;
+    font-family: Impact, Arial Black, sans-serif;
+
+    transform: scaleY(1.2);
+    line-height: 1.2;
+
+    flex-shrink: 0;  /* ⬅️ important (text compress nahi hoga) */
+}
+
+/* animation */
+@keyframes scrollText {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+/* ===========================| FOOTER |=========================== */
+/* footer background */
+.footer-section {
+    background: #ffffff;
+    color: #000000;
+    padding: 60px 0 20px;
+}
+
+/* logo */
+.footer-logo {
+    width: 180px;
+}
+
+/* social icons */
+.social-icons a {
+    display: inline-block;
+    color: #000000bd;
+    font-size: 18px;
+    margin-right: 15px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: red;
+}
+
+/* headings */
+.footer-section h5 {
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.footer-section p{
+    color: #9B2437;
+    font-family: Impact, Arial Black, sans-serif;
+    transform: scaleY(1.2);
+    line-height: 1.2;
+    font-size: 35px;
+    text-transform: uppercase;
+
+}
+/* links */
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+.sty h4{
+    color: #000000d4;
+    font-family: Impact, Arial Black, sans-serif;
+    transform: scaleY(1.2);
+    line-height: 1.2;
+    font-size: 20px;
+    font-weight: 100;
+    text-transform: uppercase;
+}
+
+.footer-section ul li {
+    margin-bottom: 6px;
+    color: #00000092;
+    cursor: pointer;
+}
+
+.footer-section ul li:hover {
+    color: #000000;
+}
+
+/* bottom bar */
+.footer-bottom {
+    border-top: 1px solid #333;
+    padding-top: 15px;
+    font-size: 14px;
+}
+
+/* bottom links */
+.footer-links a {
+    color: #000000;
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: #000000;
+}

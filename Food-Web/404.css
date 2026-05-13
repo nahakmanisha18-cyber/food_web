@@ -1,0 +1,356 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+/* ===========================| HEADER |=========================== */
+.custom-navbar {
+    background-color: #9b2437;
+    padding: 12px 0;
+}
+
+.navbar-brand img {
+    height: 45px;
+}
+
+.nav-link {
+    color: #fff !important;
+    margin: 0 10px;
+    font-weight: 500;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #ffc107 !important;
+}
+
+.btn-warning {
+    font-weight: 600;
+    border-radius: 30px;
+    padding: 6px 20px;
+}
+
+/* Menu Text */
+.navbar .nav-link {
+    color: #fff;
+    font-weight: 500;
+    margin: 0 10px;
+}
+
+/* Hover Effect */
+.navbar .nav-link:hover {
+    color: #ffc107;
+}
+
+/* Dropdown Box */
+.dropdown-menu {
+    background-color: #7c1726dc;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 0;
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-20px);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+    pointer-events: none;
+}
+
+/* Hover to show dropdown */
+.nav-item.dropdown:hover .dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+    pointer-events: auto;
+}
+
+/* Dropdown items */
+.dropdown-item {
+    color: #fff;
+    padding: 8px 20px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Hover effect for items */
+.dropdown-item:hover {
+    background-color: #7c172600;
+    color: #ffc107;
+}
+/* ===========================| COURSOLE |=========================== */
+.street-section {
+    background: #9b2437;
+    padding: 260px 0;
+    position: relative;
+}
+
+.truck-section {
+    position: relative;
+    text-align: center;
+    background: #9b2437;
+    padding: 80px 0;
+}
+
+/* Text pichhe */
+.bg-text {
+    text-transform: uppercase;
+    font-size: 65px;
+    font-weight: 300;
+    z-index: 1;
+    color: #ffffff;
+    letter-spacing: 0px;
+    transform: scaleY(1.5);
+    font-family: Impact, Arial Black, sans-serif;
+    line-height: 1.0;
+    /* Animation */
+    opacity: 0;
+    animation: fadeSlideDown 1.5s ease forwards;
+}
+
+.home-content p {
+    color: rgb(255, 255, 255);
+    margin-top: 50px;
+    font-size: 20px;
+}
+
+.home-but {
+    padding: 10px 50px;
+    border-radius: 20px;
+    color: #fff;
+    font-weight: 800;
+    background: #9b2437;
+    border: 3px solid white;
+}
+
+.home-but:hover {
+    background: white;
+    color: #000;
+    transition: 0.4s;
+}
+
+@keyframes fadeSlideDown {
+    from {
+        opacity: 0;
+        transform: translateY(250px) scaleY(1.5);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0px) scaleY(1.5);
+    }
+}
+
+.bg-text span {
+    color: #FFC9D0;
+    /* Yellow (tum change kar sakti ho) */
+}
+/* ===========================| FOOTER IMAGE |=========================== */
+/* section background */
+.footer-image {
+    background: url("image/f-bg.jpg") center/cover no-repeat;
+    padding: 100px 0px 0px;
+    position: relative;
+}
+
+/* dark overlay (important for readability) */
+.footer-image ::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0);
+    z-index: 1;
+}
+
+/* card */
+.content-card {
+    position: relative;
+    z-index: 2;
+    max-width: 700px;
+    padding: 40px 50px;
+    border-radius: 20px;
+    /* glass effect 🔥 */
+    background: rgb(255, 254, 254);
+    backdrop-filter: blur(10px);
+
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+/* heading */
+.main-heading {
+    font-size: 48px;
+    font-weight: 900;
+    color: #000000;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+    line-height: 40px;
+    font-weight: 100;
+    font-family: Impact, Arial Black, sans-serif;
+    transform: scaleY(1.2);
+    line-height: 1.0;
+
+}
+
+/* card */
+.timing-section .card {
+    background-color: #9B2437;
+    padding: 5px 15px;
+    border: none;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+
+/* timing */
+.timing-section h4 {
+    color: #ffffff;
+    font-size: 27px;
+    margin-top: 10px;
+    font-weight: 100;
+    font-family: Impact, Arial Black, sans-serif;
+    transform: scaleY(1.2);
+    line-height: 1.0;
+}
+
+/* marquee */
+.footer-image .marquee {
+    position: relative;
+    z-index: 2;
+    margin-top: 80px;
+    overflow: hidden;
+    white-space: nowrap;
+    padding: 20px 0;
+    background: transparent !important;
+}
+
+/* scrolling wrapper */
+.footer-image .marquee-content {
+    display: flex;
+    /* ⬅️ important */
+    width: max-content;
+    /* ⬅️ full width automatically */
+    animation: scrollText 15s linear infinite;
+}
+
+/* pause on hover */
+.footer-image .marquee:hover .marquee-content {
+    animation-play-state: paused;
+}
+
+/* text */
+.footer-image .marquee span {
+    font-size: 180px;
+    font-weight: bold;
+    letter-spacing: 0;
+    margin: 0;
+    padding: 0;
+    color: white;
+    text-transform: uppercase;
+
+    display: inline-block;
+    font-family: Impact, Arial Black, sans-serif;
+
+    transform: scaleY(1.2);
+    line-height: 1.2;
+
+    flex-shrink: 0;
+    /* ⬅️ important (text compress nahi hoga) */
+}
+
+/* animation */
+@keyframes scrollText {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+/* ===========================| FOOTER |=========================== */
+/* footer background */
+.footer-section {
+    background: #ffffff;
+    color: #000000;
+    padding: 60px 0 20px;
+}
+
+/* logo */
+.footer-logo {
+    width: 180px;
+}
+
+/* social icons */
+.social-icons a {
+    display: inline-block;
+    color: #000000bd;
+    font-size: 18px;
+    margin-right: 15px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: red;
+}
+
+/* headings */
+.footer-section h5 {
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.footer-section p {
+    color: #9B2437;
+    font-family: Impact, Arial Black, sans-serif;
+    transform: scaleY(1.2);
+    line-height: 1.2;
+    font-size: 35px;
+    text-transform: uppercase;
+
+}
+
+/* links */
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sty h4 {
+    color: #000000d4;
+    font-family: Impact, Arial Black, sans-serif;
+    transform: scaleY(1.2);
+    line-height: 1.2;
+    font-size: 20px;
+    font-weight: 100;
+    text-transform: uppercase;
+}
+
+.footer-section ul li {
+    margin-bottom: 6px;
+    color: #00000092;
+    cursor: pointer;
+}
+
+.footer-section ul li:hover {
+    color: #000000;
+}
+
+/* bottom bar */
+.footer-bottom {
+    border-top: 1px solid #333;
+    padding-top: 15px;
+    font-size: 14px;
+}
+
+/* bottom links */
+.footer-links a {
+    color: #000000;
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: #000000;
+}
